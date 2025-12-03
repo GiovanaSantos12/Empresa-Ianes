@@ -1,0 +1,234 @@
+:root {
+    --roxo-claro: #ebd2fa;
+    --roxo-medio: hsl(284, 46%, 69%);
+    --roxo-botao: #d96dec;
+    --roxo-hover: #c05cf9;
+    --cinza-texto: #555;
+    --cinza-claro: #fff9ff;
+    --branco: #fff;
+    --sombra-leve: 0 4px 12px rgba(0,0,0,0.08);
+    --radius: 14px;
+    --fonte: "Poppins", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--fonte);
+    background: var(--cinza-claro);
+    color: var(--cinza-texto);
+}
+
+
+.w3-container {
+    text-align: center;
+    padding: 30px 0;
+    background: var(--roxo-claro);
+}
+
+.w3-container h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 600;
+    color: #501570;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.w3-bar {
+    background: var(--roxo-medio) !important;
+    text-align: center;
+    padding: 8px 0;
+}
+
+.w3-bar .w3-bar-item {
+    color: #fff !important;
+    font-weight: 500;
+    padding: 12px 25px !important;
+    border-radius: var(--radius);
+    transition: 0.3s;
+}
+
+.w3-bar .w3-bar-item:hover {
+    background: var(--roxo-hover) !important;
+}
+
+
+.central {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+#cadastro {
+    background: var(--branco);
+    padding: 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--sombra-leve);
+}
+
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #444;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    background: #fff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: var(--roxo-botao);
+}
+
+
+button {
+    background: var(--roxo-botao);
+    border: none;
+    color: #fff;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--roxo-hover);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: var(--branco);
+    box-shadow: var(--sombra-leve);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+th {
+    background: var(--roxo-medio);
+    color: #fff;
+    padding: 14px;
+    font-size: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #fff4f6;
+}
+
+#searchNome {
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .central {
+        width: 95%;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Container dos cards */
+.card-container {
+    margin: 40px auto;
+    max-width: 1000px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Cada card */
+.card {
+    background: rgb(246, 211, 255);
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Hover */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Título */
+.card h3 {
+    color: #62017d;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Texto */
+.card p {
+    color: #000000;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* Botão */
+.card-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #62017d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: #ae13d9;
+}
+
+/* Caixa de boas-vindas */
+.welcome-box {
+    background: rgb(246, 211, 255);
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.welcome-box h2 {
+    color: #62017d;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome-box p {
+    font-size: 16px;
+    color: #000000;
+}
+
